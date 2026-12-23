@@ -7,8 +7,8 @@ import Link from "next/link";
 export default function Explore() {
   return (
     <>
-      <div className="flex flex-col justify-center items-center h-screen gap-10">
-        <div className="flex justify-center items-center gap-10">
+      <div className="flex flex-col justify-center items-center min-h-screen gap-10 px-4 py-10">
+        <div className="grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10">
           <Button
             asChild
             variant="outline"
