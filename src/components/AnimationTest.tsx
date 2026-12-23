@@ -13,8 +13,8 @@ export default function AnimationTest() {
         <div
           className="p-6 bg-primary text-primary-foreground rounded-lg animate-slideInUp"
           style={{
-            backgroundColor: "hsl(var(--primary))",
-            color: "hsl(var(--primary-foreground))",
+            backgroundColor: "var(--primary)",
+            color: "var(--primary-foreground)",
           }}
         >
           <h3 className="text-lg font-semibold mb-2">슬라이드 업</h3>
@@ -24,8 +24,8 @@ export default function AnimationTest() {
         <div
           className="p-6 bg-accent text-accent-foreground rounded-lg animate-fadeInLeft"
           style={{
-            backgroundColor: "hsl(var(--accent))",
-            color: "hsl(var(--accent-foreground))",
+            backgroundColor: "var(--accent)",
+            color: "var(--accent-foreground)",
           }}
         >
           <h3 className="text-lg font-semibold mb-2">페이드 인 왼쪽</h3>
@@ -35,8 +35,8 @@ export default function AnimationTest() {
         <div
           className="p-6 bg-secondary text-secondary-foreground rounded-lg animate-bounceIn"
           style={{
-            backgroundColor: "hsl(var(--secondary))",
-            color: "hsl(var(--secondary-foreground))",
+            backgroundColor: "var(--secondary)",
+            color: "var(--secondary-foreground)",
           }}
         >
           <h3 className="text-lg font-semibold mb-2">바운스 인</h3>
@@ -46,9 +46,9 @@ export default function AnimationTest() {
         <div
           className="p-6 border rounded-lg animate-rotateIn"
           style={{
-            backgroundColor: "hsl(var(--card))",
-            color: "hsl(var(--card-foreground))",
-            borderColor: "hsl(var(--border))",
+            backgroundColor: "var(--card)",
+            color: "var(--card-foreground)",
+            borderColor: "var(--border)",
           }}
         >
           <h3 className="text-lg font-semibold mb-2">로테이트 인</h3>
@@ -58,8 +58,8 @@ export default function AnimationTest() {
         <div
           className="p-6 rounded-lg animate-zoomIn"
           style={{
-            backgroundColor: "hsl(var(--muted))",
-            color: "hsl(var(--muted-foreground))",
+            backgroundColor: "var(--muted)",
+            color: "var(--muted-foreground)",
           }}
         >
           <h3 className="text-lg font-semibold mb-2">줌 인</h3>
@@ -68,7 +68,7 @@ export default function AnimationTest() {
 
         <div
           className="p-6 rounded-lg animate-pulse"
-          style={{ backgroundColor: "hsl(var(--destructive))", color: "white" }}
+          style={{ backgroundColor: "var(--destructive)", color: "white" }}
         >
           <h3 className="text-lg font-semibold mb-2">펄스</h3>
           <p>animate-pulse 효과</p>
@@ -79,8 +79,8 @@ export default function AnimationTest() {
         <button
           className="px-6 py-3 rounded-lg hover:animate-bounceIn transition-all"
           style={{
-            backgroundColor: "hsl(var(--primary))",
-            color: "hsl(var(--primary-foreground))",
+            backgroundColor: "var(--primary)",
+            color: "var(--primary-foreground)",
           }}
           onClick={() => window.location.reload()}
         >
